@@ -15,3 +15,8 @@ Week 2 classification practice is in [week2/week2_classification.ipynb](week2/we
 
 Week 3 Iris clustering and PCA practice is in [week3/week3_iris_clustering.ipynb](week3/week3_iris_clustering.ipynb).
 
+
+## Week 4
+
+Week 4 cross-validation, SVM tuning, and model saving practice is in [week4/week4_svm_tuning.ipynb](week4/week4_svm_tuning.ipynb).
+
