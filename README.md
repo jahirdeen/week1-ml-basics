@@ -10,3 +10,8 @@ The CSV is a small sample dataset for practice, so the predictions are only an e
 
 Week 2 classification practice is in [week2/week2_classification.ipynb](week2/week2_classification.ipynb). The notebook fetches the Titanic data from OpenML when run, then compares logistic regression, a decision tree, and KNN.
 
+
+## Week 3
+
+Week 3 Iris clustering and PCA practice is in [week3/week3_iris_clustering.ipynb](week3/week3_iris_clustering.ipynb).
+
